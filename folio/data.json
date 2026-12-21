@@ -1,7 +1,7 @@
 {
   "app": "Folio",
   "version": 2,
-  "syncedAt": 1797876523323,
+  "syncedAt": 1797878542346,
   "notebooks": {
     "nb_default": {
       "id": "nb_default",
@@ -88,9 +88,9 @@
     },
     "page_mxn5uv6o_c4wuw": {
       "id": "page_mxn5uv6o_c4wuw",
-      "parentId": "page_mxug7mbi_83n4b",
+      "parentId": null,
       "notebookId": "nb_mxn8myuo_lhc61",
-      "order": 0,
+      "order": 6,
       "isFolder": false,
       "allOrder": 1,
       "boxes": [],
@@ -111,7 +111,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797245987424,
-      "updatedAt": 1797876520090
+      "updatedAt": 1797877822566
     },
     "page_mxoo7sca_md99n": {
       "id": "page_mxoo7sca_md99n",
@@ -190,7 +190,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797429143332,
-      "updatedAt": 1797871987145
+      "updatedAt": 1797877820839
     },
     "page_mxrd3bsh_t3fbr": {
       "id": "page_mxrd3bsh_t3fbr",
@@ -268,7 +268,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797500064086,
-      "updatedAt": 1797827637477
+      "updatedAt": 1797877820839
     },
     "page_mxro0stp_yc9cv": {
       "id": "page_mxro0stp_yc9cv",
@@ -346,7 +346,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797533199012,
-      "updatedAt": 1797871965398
+      "updatedAt": 1797877820839
     },
     "page_mxsv5cgb_zbb5y": {
       "id": "page_mxsv5cgb_zbb5y",
@@ -372,7 +372,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797590797643,
-      "updatedAt": 1797871975000
+      "updatedAt": 1797877820839
     },
     "page_mxt7cq9u_4l649": {
       "id": "page_mxt7cq9u_4l649",
@@ -398,7 +398,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797611297538,
-      "updatedAt": 1797872000108
+      "updatedAt": 1797877820839
     },
     "page_mxug7mbi_83n4b": {
       "id": "page_mxug7mbi_83n4b",
@@ -424,13 +424,13 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797686641854,
-      "updatedAt": 1797740460291
+      "updatedAt": 1797877820839
     },
     "page_mxuplsqr_ijd73": {
       "id": "page_mxuplsqr_ijd73",
       "parentId": "page_mxug7mbi_83n4b",
       "notebookId": "nb_mxn8myuo_lhc61",
-      "order": 1,
+      "order": 0,
       "isFolder": false,
       "boxes": [],
       "bg": "",
@@ -450,7 +450,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797702419907,
-      "updatedAt": 1797876521260
+      "updatedAt": 1797876527628
     },
     "page_mws7skwh_8t42u": {
       "id": "page_mws7skwh_8t42u",
@@ -616,7 +616,7 @@
     "page_mxrd3r23_6pfse": true,
     "page_mxrd3bsh_t3fbr": true,
     "side:nb_mxn8myuo_lhc61": false,
-    "page_mxug7mbi_83n4b": true
+    "page_mxug7mbi_83n4b": false
   },
   "lastColor": {
     "type": "bc",
