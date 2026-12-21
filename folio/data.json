@@ -1,7 +1,7 @@
 {
   "app": "Folio",
   "version": 2,
-  "syncedAt": 1797874947657,
+  "syncedAt": 1797874985579,
   "notebooks": {
     "nb_mxmwiote_ovgsq": {
       "id": "nb_mxmwiote_ovgsq",
@@ -111,7 +111,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797245987424,
-      "updatedAt": 1797874780926
+      "updatedAt": 1797874984885
     },
     "page_mxoo7sca_md99n": {
       "id": "page_mxoo7sca_md99n",
@@ -474,9 +474,9 @@
       "pinned": false,
       "favorite": false,
       "archived": false,
-      "trashed": false,
+      "trashed": true,
       "createdAt": 1795374788561,
-      "updatedAt": 1795441505614
+      "updatedAt": 1797874976922
     },
     "page_mws814ka_lyb0z": {
       "id": "page_mws814ka_lyb0z",
@@ -500,9 +500,9 @@
       "pinned": false,
       "favorite": false,
       "archived": false,
-      "trashed": false,
+      "trashed": true,
       "createdAt": 1795375187290,
-      "updatedAt": 1795375771553
+      "updatedAt": 1797874970015
     },
     "page_mwsxd3gm_lh9ji": {
       "id": "page_mwsxd3gm_lh9ji",
@@ -552,9 +552,9 @@
       "pinned": false,
       "favorite": false,
       "archived": false,
-      "trashed": false,
+      "trashed": true,
       "createdAt": 1795417778351,
-      "updatedAt": 1795417829631
+      "updatedAt": 1797874972864
     }
   },
   "tombstones": {
