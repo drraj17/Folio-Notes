@@ -1,17 +1,8 @@
 {
   "app": "Folio",
   "version": 2,
-  "syncedAt": 1797878561637,
+  "syncedAt": 1797878997847,
   "notebooks": {
-    "nb_default": {
-      "id": "nb_default",
-      "name": "My Notes",
-      "icon": "📁",
-      "color": "",
-      "order": 0,
-      "createdAt": 1797876415845,
-      "updatedAt": 1797876415845
-    },
     "nb_mxmwiote_ovgsq": {
       "id": "nb_mxmwiote_ovgsq",
       "name": "My Notes",
@@ -584,7 +575,7 @@
       "nb_workspace": 1795374854040,
       "nb_personal": 1795374857747,
       "nb_mxmjwich_18zx4": 1797230299753,
-      "nb_default": 1797230302754,
+      "nb_default": 1797878569252,
       "nb_mxn5vznu_2ck0o": 1797248309611,
       "nb_mxonvaap_ntrs2": 1797336715118,
       "nb_mws7tc93_4gknx": 1797875083062
