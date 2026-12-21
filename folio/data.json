@@ -1,7 +1,7 @@
 {
   "app": "Folio",
   "version": 2,
-  "syncedAt": 1797875062139,
+  "syncedAt": 1797875128195,
   "notebooks": {
     "nb_mxmwiote_ovgsq": {
       "id": "nb_mxmwiote_ovgsq",
@@ -17,7 +17,7 @@
       "name": "GitHub",
       "icon": "📁",
       "color": "#2563eb",
-      "order": 1,
+      "order": 2,
       "createdAt": 1797250657776,
       "updatedAt": 1797518309476
     },
@@ -26,25 +26,16 @@
       "name": "Markets",
       "icon": "📁",
       "color": "#dc2626",
-      "order": 2,
+      "order": 4,
       "createdAt": 1797499978848,
       "updatedAt": 1797518323243
-    },
-    "nb_mws7tc93_4gknx": {
-      "id": "nb_mws7tc93_4gknx",
-      "name": "Check",
-      "icon": "📓",
-      "color": "",
-      "order": 2,
-      "createdAt": 1795374824007,
-      "updatedAt": 1795417702233
     },
     "nb_mws80dw9_4xrbf": {
       "id": "nb_mws80dw9_4xrbf",
       "name": "Trading",
       "icon": "⭐",
       "color": "",
-      "order": 1,
+      "order": 3,
       "createdAt": 1795375152729,
       "updatedAt": 1795417702233
     },
@@ -53,7 +44,7 @@
       "name": "Learn Stock Market",
       "icon": "🚀",
       "color": "",
-      "order": 0,
+      "order": 1,
       "createdAt": 1795417670623,
       "updatedAt": 1795417702233
     }
@@ -455,7 +446,7 @@
     "page_mws7skwh_8t42u": {
       "id": "page_mws7skwh_8t42u",
       "parentId": null,
-      "notebookId": "nb_mws7tc93_4gknx",
+      "notebookId": null,
       "order": 0,
       "isFolder": false,
       "boxes": [],
@@ -476,7 +467,7 @@
       "archived": false,
       "trashed": true,
       "createdAt": 1795374788561,
-      "updatedAt": 1797874976922
+      "updatedAt": 1797875083062
     },
     "page_mws814ka_lyb0z": {
       "id": "page_mws814ka_lyb0z",
@@ -586,7 +577,8 @@
       "nb_mxmjwich_18zx4": 1797230299753,
       "nb_default": 1797230302754,
       "nb_mxn5vznu_2ck0o": 1797248309611,
-      "nb_mxonvaap_ntrs2": 1797336715118
+      "nb_mxonvaap_ntrs2": 1797336715118,
+      "nb_mws7tc93_4gknx": 1797875083062
     }
   },
   "expanded": {
