@@ -1,7 +1,7 @@
 {
   "app": "Folio",
   "version": 2,
-  "syncedAt": 1797876458278,
+  "syncedAt": 1797876483422,
   "notebooks": {
     "nb_default": {
       "id": "nb_default",
@@ -111,7 +111,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797245987424,
-      "updatedAt": 1797874984885
+      "updatedAt": 1797876481106
     },
     "page_mxoo7sca_md99n": {
       "id": "page_mxoo7sca_md99n",
@@ -623,7 +623,7 @@
     "color": "yellow"
   },
   "settings": {
-    "theme": "light",
+    "theme": "dark",
     "fontFamily": "system",
     "tamilFontFamily": "ta_system",
     "fontSize": "medium"
