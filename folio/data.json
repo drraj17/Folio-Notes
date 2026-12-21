@@ -1,7 +1,7 @@
 {
   "app": "Folio",
   "version": 2,
-  "syncedAt": 1797876483422,
+  "syncedAt": 1797876523323,
   "notebooks": {
     "nb_default": {
       "id": "nb_default",
@@ -111,7 +111,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797245987424,
-      "updatedAt": 1797876481106
+      "updatedAt": 1797876520090
     },
     "page_mxoo7sca_md99n": {
       "id": "page_mxoo7sca_md99n",
@@ -450,7 +450,7 @@
       "archived": false,
       "trashed": false,
       "createdAt": 1797702419907,
-      "updatedAt": 1797874677685
+      "updatedAt": 1797876521260
     },
     "page_mws7skwh_8t42u": {
       "id": "page_mws7skwh_8t42u",
